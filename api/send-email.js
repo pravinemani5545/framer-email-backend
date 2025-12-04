@@ -17,7 +17,7 @@ export default async function handler(req, res) {
 
     const mailOptions = {
         from: email,
-        to: "pirathapanahilan2001@gmail.com",
+        to: "pravinemanivannan8@gmail.com",
         subject: "New Lead Submission",
         text: `
 Name: ${fullName}

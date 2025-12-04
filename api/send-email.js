@@ -20,7 +20,7 @@ export default async function handler(req, res) {
     const transporter = nodemailer.createTransport({
         service: "gmail",
         auth: {
-            user: "pirathapanahilan2001@gmail.com",
+            user: "pravinemanivannan8@gmail.com",
             pass: process.env.GMAIL_APP_PASSWORD, // stored securely
         },
     });
